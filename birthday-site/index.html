@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday 🤍</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Caveat:wght@700&amp;family=Gloria+Hallelujah&amp;family=Aref+Ruqaa&amp;family=Cairo&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#6b0006;color:#fff;font-family:'Gloria Hallelujah','Cairo',cursive;text-align:center;overflow-x:hidden;padding-bottom:130px}
+section{display:none;min-height:90vh;padding:28px 16px;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+section.on{display:flex}
+h1{font:400 2.4rem 'Great Vibes','Aref Ruqaa',cursive}
+h2{font:700 2.5rem 'Caveat','Aref Ruqaa',cursive}
+.wrap{width:100%;max-width:560px}
+p{line-height:1.9;font-size:.92rem;white-space:pre-wrap}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.link{text-decoration:underline;font-size:1.1rem}
+.env{position:relative;width:250px;height:170px;background:#8d0a1c;box-shadow:0 10px 25px #0006;overflow:hidden}
+.env:before{content:"";position:absolute;inset:0;background:#7d0717;clip-path:polygon(0 0,100% 0,50% 62%)}
+.env b{position:absolute;left:97px;top:76px;width:56px;height:56px;border-radius:50%;background:#e6d3a8;color:#8a6d35;font-size:28px;line-height:56px}
+.gifts{display:flex;gap:16px;width:100%;justify-content:center}.gifts button{font-size:.85rem;flex:1;max-width:110px}.gifts i{display:block;font-size:4rem;font-style:normal}
+.ph{display:block;background:#b9777d center/cover;position:relative;min-height:90px;cursor:pointer}
+.pol{width:150px;height:185px;border:9px solid #fff;border-bottom-width:28px;transform:rotate(-7deg);box-shadow:0 8px 18px #0007}
+.pol+.pol{transform:rotate(8deg)}
+.row{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap}
+.card{background:#fff;color:#6b0006;padding:22px 16px;box-shadow:0 8px 20px #0006}
+.mem{display:flex;align-items:center;font-family:'Cairo',serif}
+.strip{width:82px;flex:none;background:#8d0a1c;padding:6px;transform:rotate(-6deg);z-index:1;margin-right:-8px}
+.strip .ph{height:80px;min-height:0;margin:5px 0}
+.board{display:grid;grid-template-columns:1fr 1fr;gap:26px;width:100%;max-width:420px}
+.board figure{rotate:-4deg}
+.board figure:nth-child(even){rotate:5deg;position:relative;top:35px}
+.board .ph{height:130px;border:5px solid #9d1022}
+.board .cap{white-space:pre-wrap;background:#fff;color:#6b0006;font-size:.75rem;line-height:1.6;padding:6px;min-height:32px}
+.bg{position:relative;isolation:isolate}
+.bg>.back{position:absolute;inset:0;z-index:-1;opacity:.3}
+.ging{padding:28px;background:#f3e6dc repeating-linear-gradient(0deg,#8d0a1c55 0 14px,transparent 14px 28px);position:relative}
+.ging:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#8d0a1c55 0 14px,transparent 14px 28px)}
+.ging .card{position:relative}
+.vinyl{width:110px;height:110px;border-radius:50%;background:repeating-radial-gradient(#111 0 3px,#2b2b2b 4px 5px);font-family:'Great Vibes',cursive;font-size:1.3rem;animation:s 8s linear infinite}
+@keyframes s{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){.vinyl{animation:none}}
+video,iframe{width:100%;aspect-ratio:16/9;border:0;background:#000}
+.stamp{width:110px;height:135px;border:7px dotted #fff;background-color:#b9777d;transform:rotate(6deg)}
+#end{padding:0}
+#end .ph{width:100%;min-height:100vh;display:flex;align-items:flex-end;justify-content:center;padding:0 12px 110px}
+#end h2{font:400 2.6rem 'Great Vibes','Aref Ruqaa',serif;text-shadow:0 2px 10px #000}
+#bar{position:fixed;bottom:0;left:0;right:0;background:#fff;color:#6b0006;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:10px;font:14px 'Cairo',sans-serif;z-index:9}
+#bar button{border:1px solid #6b0006;border-radius:8px;padding:6px 12px}
+body.edit [data-t]{outline:1px dashed #e8a0a8;min-width:30px}
+body.edit .ph:after{content:"📷 صورة";position:absolute;top:4px;right:4px;font-size:18px}
+.songbtn{display:inline-block;background:#fff;color:#6b0006;border-radius:30px;padding:12px 22px;text-decoration:none;font-size:1rem}
+.songbtn:not([href]){display:none}
+body.edit .songbtn:not([href]){display:inline-block;opacity:.6}
+#songurl{width:100%;max-width:420px;font:15px sans-serif;padding:10px;border-radius:10px;border:0;text-align:left}
+</style></head><body data-pw="1908" class="" data-final="1" style="padding-bottom: 0px;">
+
+<section id="lock" class="on">
+ <div style="font-size:3rem">🔒</div>
+ <h2 data-t="">Enter the PIN</h2>
+ <input id="pw" type="password" inputmode="numeric" maxlength="4" placeholder="PIN" autocomplete="off" style="font:18px sans-serif;text-align:center;padding:10px;border-radius:10px;border:0;width:220px">
+ <p data-t="">The day i said yes</p>
+ <button class="link" id="go">Open</button>
+ <p id="err" hidden="">Wrong PIN, try again 🤍</p>
+</section>
+
+<section id="home" class="">
+ <h1 data-t="">Happy Birthday, 3moury !</h1>
+ <button class="env" data-go="gifts" aria-label="open"><b>♥</b></button>
+ <p data-t="">tap the envelope for the surprise…</p>
+</section>
+
+<section id="gifts" class="">
+ <h2 data-t="">Gifts for you</h2>
+ <div class="gifts">
+  <button data-go="msg"><i>💌</i><span data-t="">Message</span></button>
+  <button data-go="memories"><i>🧸</i><span data-t="">Memories</span></button>
+  <button data-go="flowers"><i>💐</i><span data-t="">Special for you</span></button>
+ </div>
+</section>
+
+<section id="msg" class="">
+ <div class="row"><span class="ph pol" style="background-image: url(&quot;photo1.jpg&quot;);"></span><span class="ph pol" style="background-image: url(&quot;photo2.jpg&quot;);"></span><span style="font-size:3rem">🎈</span></div>
+ <h1 data-t="" style="font-size:1.6rem">Happy Birthday, my love 🤍</h1>
+ <p class="wrap" data-t="" dir="auto">Today is one of the most special and important days to me because it's your birthday, my love. ❤️</p><div><br></div><div>Happy birthday, baby. I hope you always stay by my side, and I hope God keeps you in my life forever, until we achieve everything we've ever dreamed of together.</div><div><br></div><div>No matter how much I talk or try to explain how important you are to me, I don't think you'll ever understand just how much you mean to me. I honestly can't imagine going through even a single moment or second without you being there. Whether I'm happy or sad, laughing or crying, I always find myself running to you like a little kid just to tell you everything. I feel like no moment is complete unless you're a part of it.</div><div><br></div><div>I also can't explain how genuinely good of a person you are and how happy I am that we're together. I really feel like I made the right choice. I look at you and see such a good future husband and an amazing father to our future kids (يعني ان شاء الله 😂❤️). You have so much love and kindness in you. You're someone I'm completely sure loves me more than he loves himself. You're ambitious, smart, and no matter how many problems I come to you with, all it takes is one sentence from you, " أنا هتصرف " and somehow you really do. Thank you for always making me feel safe, for always reassuring me, and for making me feel like the most important and special person in your life.</div><div><br></div><div>And honestly, just like I told you before, I've started investing in you . I know that's a big word, but I really mean it. I genuinely can't see myself with anyone other than you anymore. I want to spend the rest of my life with you, my love. I'm willing to work on myself and change things for you, just so we can both feel comfortable and happy in this relationship. I want us to keep growing together, make this relationship the best it can be for both of us, and keep choosing each other until we finally get married and build a beautiful life together.</div><div><br></div><div>I'm genuinely so happy and proud to be your girl, ياعمورتي 😂❤️.</div><div><br></div><div>I'm also so happy with where we are right now. We've been through so many difficult things together, and somehow we turned what once felt impossible into something that makes me say, "Yes, this is exactly what I want." And I'm willing to work on anything and do whatever it takes for us to keep going and make this work.</div><div><br></div><div>I love you so much. I pray that I get to see you achieve everything you've ever wanted because you deserve every beautiful thing in this world. And honestly, anyone who has you in their life is so lucky, my l baby. Because, just like I always tell you, you have such a pure heart. You're genuinely one of the kindest people I know, someone who's so easy to love and be around, and everyone naturally loves you and enjoys having you around.</div><div><br></div><div>I'm so excited for everything that's waiting for us in the future. I'm so happy that I get to experience life with you, and I can't wait for all the memories we're still going to make together.</div><div><br></div><div>I love you so, so much.</div><div><br></div><div>Your girl Koki ❤️</div><p></p>
+ <button class="link" data-go="gifts">Back</button>
+</section>
+
+<section id="memories" class="">
+ <h2 data-t="">Memories Made With You</h2>
+ <div class="mem wrap">
+  <div class="strip"><span class="ph" style="background-image: url(&quot;photo3.jpg&quot;);"></span><span class="ph" style="background-image: url(&quot;photo4.jpg&quot;);"></span><span class="ph" style="background-image: url(&quot;photo5.jpg&quot;);"></span><span class="ph" style="background-image: url(&quot;photo6.jpg&quot;);"></span></div>
+  <div class="card"><p data-t="" dir="auto">Every photo here tells a story, a moment filled with laughter and love.
+I can't wait to make even more memories with you. 🤍</p></div>
+ </div>
+ <div class="bg wrap" style="padding:30px 8px 50px">
+  <span class="ph back" style="background-image: url(&quot;photo7.jpg&quot;);"></span>
+  <div class="board" style="margin:auto">
+   <figure><span class="ph" style="background-image: url(&quot;photo8.jpg&quot;);"></span><div class="cap" data-t="" dir="auto">مع اننا كنا متخانقين بس دي من اكتر الصور اللي بحبها لينا واحسنهم كنت مبسوطة اننا شكلنا حلو سوا كده ودي من الصور اللي هوريها لعيالنا عشان اقولهم بصو كوكي وعموري كانو عسل وهما في الجامعة سوا ازاي 😂❤️❤️</div></figure>
+   <figure><span class="ph" style="background-image: url(&quot;photo9.jpg&quot;);"></span><div class="cap" data-t="" dir="auto">16/4/2026<div>من احلى العيد ميلادات اللي اتعملت ليا وكان فعلا يوم حلو اوي وكنت مبسوطة بكم الeffort الفظيع المعمول وقد ايه انت مهتم بكل حاجة انا بقولها ليك وبجد الهدايا الهاند ميد اللي كنت عاملهالي وقتها من اكتر الحاجات اللي كان نفسي تتعملي وكنت بجد مبسوطة اوي وكنت حاسة بتحبني اوي فعلا وبجد من الايام اللي عمري مهنساها وقد ايه حاولت تبسطني وتحاول تجيبلي صحابي بجد بجد يوم بيرفيكت ومنتظرة القادم 😂😂😂😭😭❤️❤️</div></div></figure>
+   <figure><span class="ph" style="background-image: url(&quot;photo10.jpg&quot;);"></span><div class="cap" data-t="" dir="auto">اليوم اللي بعده حسيت ان علاقتنا اتغيرت بعدها ١٨٠ درجة وكان من اصعب الاوقات على علاقتنا بس انت يومها رغم اني فعلا كنت شايلة منك ومش قادرة اسامحك بس حاسة من بعد اليوم ده وبعد م شوفت فعلا الحب ف عينيك وانا حسيت ان علاقتنا تستاهل اديها فرصة تانية وفعلا اليوم كان حلو اوي وكنت مبسوطة انك وقتها ودايما عموما بتعاملني ك كوكي بنوتك 😂❤️❤️</div></figure>
+   <figure><span class="ph" style="background-image: url(&quot;photo11.jpg&quot;);"></span><div class="cap" data-t="" dir="auto">اكتر يوم بحبه وكنت حاسة ان حبي ليك اضعاف وقتها بجد بجد بحب اليوم ده اوي ومن اكتر الايام اللي بتثبتلي ان كل م نبعد بنحب بعض اكتر كنت واحشني واحشني لدرجة مش متخيلها وكنت حاسة انك حبيبي وعموما تفكيري وقتها والفترة دي عموما هو انك عموري حبيبي وجوزي المستقبلي ومش حد ممكن احس ولو ل ١٪ اني اقدر اعيش حياتي من غيره بحبك ويارب ايامنا كلها سوا بنفس درجة حب اليوم ده كده 😂😂❤️❤️</div></figure>
+   <figure><span class="ph" style="background-image: url(&quot;photo12.jpg&quot;);"></span><div class="cap" data-t="" dir="auto">طبعا مش انا اللي هقولك قد ايه اليوم ده كان حلو بالنسبالنا 😂😂❤️ <div>بس كنت مبسوطة اوي اوي وكان طبعا باين من دلعي عليك وقتها 🤭</div><div>بس عموما يعني بجد انا نفسي اتجوز عشان تفضل تغرقني بوس كده وتدلعني زي مابتعمل دايما ياعموري 😘❤️❤️</div></div></figure>
+   <figure><span class="ph" style="background-image: url(&quot;photo13.jpg&quot;);"></span><div class="cap" data-t="" dir="auto">19/8/2025 <div>اهم يوم في حياتنا ده 😂😂❤️❤️</div><div>بحبك ياعموري وبحب انك دايما بتعمل اقصى ما عندك عشان تدلعني وترضيني ياحبيبي ربنا يخليك ليا وهفضل معاك وجنبك لحد م الخاتم الفضة اللي جبتهولي يبقي ألماظ 😂😂😂</div></div></figure>
+  </div>
+ </div>
+ <button class="link" data-go="gifts">Back</button>
+</section>
+
+<section id="flowers" class="">
+ <div class="ging wrap"><div class="card"><p data-t="" dir="auto">If I could, I would hand you these flowers in person and watch your smile light up the room.</p><div><div>These may only be virtual flowers, but the love behind them is real. 🌷🤍 </div></div><div>بما اني مش بإيدي اني اجبلك ورد في الحقيقة ❤️😂</div><p></p></div></div>
+ <div class="row"><span style="font-size:4.5rem">💐</span><button class="vinyl" data-go="song">Click Here</button></div>
+ <button class="link" data-go="gifts">Back</button>
+</section>
+
+<section id="song" class="">
+ <h2 data-t="">Special for u ya Hayatii&nbsp;</h2>
+ <div class="wrap" id="media"><video controls="" playsinline="" src="video.mp4"></video></div>
+ 
+ <div class="row"><span class="ph stamp" style="background-image: url(&quot;photo14.jpg&quot;);"></span><span class="ph stamp" style="background-image: url(&quot;photo15.jpg&quot;);"></span></div>
+ <a class="songbtn" id="songlink" target="_blank" rel="noopener" href="https://youtu.be/yOx2JBeOzkk?si=S8OZ8BHTOSuYT_gk"><span data-t="">🎧 Listen to this&nbsp;<br>No one deserves these words more than you. This song says everything I wish I could tell you. ❤️<br></span></a>
+ 
+ <button class="link" data-go="end">Next</button>
+</section>
+
+<section id="end" class="">
+ <div class="ph" style="background-image: url(&quot;photo16.jpg&quot;);"><h2 data-t="">Happy Birthday</h2></div>
+</section>
+
+
+
+<input type="file" id="file" hidden="" accept="video/*,audio/*">
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let target;
+function show(id){$$('section').forEach(s=>s.classList.toggle('on',s.id===id));scrollTo(0,0);const v=$('video');if(v&&id!=='song')v.pause()}
+const editing=()=>document.body.classList.contains('edit');
+function read(f,cb){const r=new FileReader();r.onload=()=>cb(r.result);r.readAsDataURL(f)}
+function pick(type,cb){const i=$('#file');i.accept=type;i.value='';i.onchange=()=>i.files[0]&&cb(i.files[0]);i.click()}
+function photo(el){pick('image/*',f=>read(f,src=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1200/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);el.style.backgroundImage=`url("${c.toDataURL('image/jpeg',.8)}")`};im.src=src}))}
+const norm=t=>t.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).trim();
+function unlock(){const k=document.body.dataset.pw;if(norm($('#pw').value)===k)show('home');else $('#err').hidden=false}
+$('#go').onclick=unlock;
+$('#pw').onkeydown=e=>{if(e.key==='Enter')unlock()};
+document.addEventListener('click',e=>{
+ if(editing()){
+  if(e.target.closest('[data-t]')){e.preventDefault();return}
+  const p=e.target.closest('.ph');if(p){photo(p);return}
+ }
+ const g=e.target.closest('[data-go]');if(g)show(g.dataset.go);
+});
+if(!document.body.dataset.final){
+ $('#setpw').onclick=()=>{const v=prompt('New 4-digit PIN:');if(v){if(/^\d{4}$/.test(norm(v))){document.body.dataset.pw=norm(v);alert('PIN saved')}else alert('Use 4 digits')}};
+ $('#ed').onclick=()=>{const on=document.body.classList.toggle('edit');$$('[data-t]').forEach(x=>x.contentEditable=on);$('#ed').textContent=on?'👁 Preview':'✏️ Edit'};
+ $('#nx').onclick=()=>{const a=$$('section'),i=a.findIndex(s=>s.classList.contains('on'));show(a[(i+1)%a.length].id)};
+ $('#upV').onclick=()=>pick('video/*,audio/*',f=>read(f,src=>{$('#media').innerHTML='<video controls playsinline></video>';$('video').setAttribute('src',src)}));
+ $('#yt').onclick=()=>{const m=(prompt('YouTube link:')||'').match(/(?:v=|youtu\.be\/|shorts\/)([\w-]{11})/);if(m)$('#media').innerHTML=`<iframe src="https://www.youtube.com/embed/${m[1]}" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><a style="color:#fff" href="https://youtu.be/${m[1]}" target="_blank">▶ YouTube</a>`};
+ $('#ed').click();
+ const link=$('#songlink'),box=$('#songurl');
+ box.value=link.getAttribute('href')||'';
+ box.oninput=()=>{let u=(box.value.match(/https?:\/\/\S+/)||[box.value.trim()])[0];if(u&&!/^https?:\/\//i.test(u))u='https://'+u;u?link.setAttribute('href',u):link.removeAttribute('href')};
+ function download(final){
+  const c=document.documentElement.cloneNode(true),b=c.querySelector('body');
+  b.classList.remove('edit');b.removeAttribute('style');
+  c.querySelectorAll('[contenteditable]').forEach(x=>x.removeAttribute('contenteditable'));
+  c.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='lock'));
+  c.querySelector('#err').hidden=true;
+  c.querySelector('#ed').textContent='✏️ Edit';
+  if(final){b.dataset.final='1';b.style.paddingBottom='0';c.querySelectorAll('.editor').forEach(x=>x.remove())}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['<!DOCTYPE html>'+c.outerHTML],{type:'text/html'}));
+  a.download=final?'index.html':'birthday-edit.html';document.body.appendChild(a);a.click();a.remove();
+ }
+ $('#draft').onclick=()=>download(false);
+ $('#save').onclick=()=>download(true);
+}
+</script>
+
+</body></html>
